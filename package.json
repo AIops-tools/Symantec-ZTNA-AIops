@@ -1,6 +1,6 @@
 {
   "name": "@zw008/symantec-ztna-aiops",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Governed Symantec ZTNA operations — 40 MCP tools, read-only with audit.",
   "private": true,
   "license": "MIT",
